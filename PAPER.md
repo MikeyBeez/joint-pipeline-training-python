@@ -2,7 +2,7 @@
 
 **Authors:** Research Team  
 **Date:** August 4, 2025  
-**Repository:** https://github.com/bardabun/joint-pipeline-training-python
+**Repository:** https://github.com/MikeyBeez/joint-pipeline-training-python
 
 ## Abstract
 
@@ -181,11 +181,11 @@ This work opens new possibilities for parameter-efficient model design and chall
 
 All experiments are fully reproducible using our open-source implementation:
 
-**Repository**: https://github.com/bardabun/joint-pipeline-training-python
+**Repository**: https://github.com/MikeyBeez/joint-pipeline-training-python
 
 **Quick Start**:
 ```bash
-git clone https://github.com/bardabun/joint-pipeline-training-python
+git clone git@github.com:MikeyBeez/joint-pipeline-training-python.git
 cd joint-pipeline-training-python
 uv run python experiment_runner.py
 ```
@@ -207,6 +207,6 @@ uv run python experiment_runner.py
 
 ---
 
-**Code Availability**: https://github.com/bardabun/joint-pipeline-training-python  
+**Code Availability**: https://github.com/MikeyBeez/joint-pipeline-training-python  
 **License**: MIT  
 **Contact**: Available through GitHub repository issues

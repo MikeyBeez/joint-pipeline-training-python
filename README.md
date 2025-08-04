@@ -44,7 +44,7 @@ Joint training faces a unique challenge: simultaneously learning meaningful repr
 
 ```bash
 # Clone the repository
-git clone https://github.com/bardabun/joint-pipeline-training-python
+git clone git@github.com:MikeyBeez/joint-pipeline-training-python.git
 cd joint-pipeline-training-python
 
 # Run the breakthrough experiments
@@ -142,7 +142,7 @@ If you use this work in your research, please cite:
   title={Joint Pipeline Training: Achieving Parameter-Efficient Task-Aware Compression with Differential Learning Rates},
   author={Research Team},
   year={2025},
-  url={https://github.com/bardabun/joint-pipeline-training-python}
+  url={https://github.com/MikeyBeez/joint-pipeline-training-python}
 }
 ```
 
@@ -152,6 +152,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-🔗 **Repository**: https://github.com/bardabun/joint-pipeline-training-python  
+🔗 **Repository**: https://github.com/MikeyBeez/joint-pipeline-training-python  
 📄 **Full Paper**: [PAPER.md](PAPER.md)  
 🎯 **Key Innovation**: Differential learning rates solve the dual learning burden problem
